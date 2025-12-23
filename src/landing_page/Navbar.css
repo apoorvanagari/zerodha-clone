@@ -1,0 +1,25 @@
+.customNav{
+    height: 4.5rem;
+    /* position: fixed;
+    top: 0; */
+
+}
+
+.navlinks .navbar-nav{
+    display: flex;
+    justify-content: space-evenly;
+    margin-right: 1rem;
+    font-size: 1.1rem;
+
+
+}
+
+.each-link{
+    margin-right: 1.5rem;
+}
+
+.brand{
+    color: rgb(85, 85, 236);
+    margin-left: 3.5rem;
+    font-weight: bold;
+}
